@@ -22,3 +22,6 @@ Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here<
 https://www.facebook.com/Tamarahmcphie22
 
 
+## Diabetes Information Tecnologies
+
+Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" title="Brolis Sensor Technology">See Here</a><br>
