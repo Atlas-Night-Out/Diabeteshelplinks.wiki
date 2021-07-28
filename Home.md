@@ -14,8 +14,8 @@ Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type
 
 ## Groups
 
-Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Xdrip">See Here</a><br>
-CGM in the Cloud <a href="https://www.facebook.com/groups/cgminthecloud/" title="CGM in the Cloud">See Here</a><br>
+Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">See Here</a><br>
+CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 
 
