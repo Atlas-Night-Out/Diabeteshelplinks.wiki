@@ -13,6 +13,8 @@ Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type
 ## Groups
 
 CGM in the Cloud <a href="https://www.facebook.com/groups/cgminthecloud/" title="CGM in the Cloud">See Here</a><br>
+Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
+
 
 
 
