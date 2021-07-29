@@ -16,7 +16,7 @@ Nightscout Reporter <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid
 
 ## Groups
 
-The UKWideCycleRide Community - Diabetes.uk  <a href="https://www.facebook.com/groups/693788144706854"title="The UKWideCycleRide Community - Diabetes.uk s">See Here</a><br>
+The UKWideCycleRide Community - Diabetes.uk  <a href="https://www.facebook.com/groups/693788144706854" title="The UKWideCycleRide Community - Diabetes.uk">See Here</a><br>
 Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">See Here</a><br>
 CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
