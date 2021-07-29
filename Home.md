@@ -5,7 +5,7 @@ Welcome to the Diabetes helpful links page created to give you an easy one-stop 
 ## Web Sites
 
 Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
-The #UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
+The UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
 Swim22 - Diabetes.uk <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">See Here</a><br>
 Tide Pool <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">See Here</a> (Your gateway to understanding your Diabetes data)<br>
 Riding for Lives <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">See Here</a><br>
