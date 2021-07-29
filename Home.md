@@ -28,12 +28,6 @@ Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here<
 
 Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" title="Brolis Sensor Technology">See Here</a> (Video)<br>
 Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sensor Technology Web site">See Here</a> (Web site)<br>
-<<<<<<< HEAD
-
-## Diabetes News
-=======
 Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring-is-cgm-game-changer/" title="Longevity Techology ">See Here</a>Smart tech earring is CGM game-changer<br>
 
 ## Diabetes News
-
->>>>>>> 11408db0694045497ec03f2459248f267f568204
