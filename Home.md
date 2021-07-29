@@ -28,3 +28,7 @@ https://www.facebook.com/Tamarahmcphie22
 
 Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" title="Brolis Sensor Technology">See Here</a> (Video)<br>
 Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sensor Technology Web site">See Here</a> (Web site)<br>
+Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring-is-cgm-game-changer/" title="Longevity Techology ">See Here</a>Smart tech earring is CGM game-changer<br>
+
+## Diabetes News
+
