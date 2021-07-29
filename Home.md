@@ -22,7 +22,7 @@ CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" tit
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 
 
-https://www.facebook.com/groups/693788144706854
+
 
 
 ## Diabetes Information Technologies
