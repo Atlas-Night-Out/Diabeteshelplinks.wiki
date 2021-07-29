@@ -7,7 +7,7 @@ Welcome to the Diabetes helpful links page created to give you an easy one-stop 
 Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
 The #UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
 Swim22 - Diabetes.uk <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">See Here</a><br>
-Tide Pool <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">See Here</a> (Your gateway to understanding your Diabetes data)<br> 
+Tide Pool <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">See Here</a> (Your gateway to understanding your Diabetes data)<br>
 Riding for Lives <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">See Here</a><br>
 We are Cycling UK  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhBfEiwALE19Sc_JwoxwmKLhSA9Tyz28aN1Ca7CbvZw8D-DSKLPDC6BUOPiW8YiOehoCoh4QAvD_BwE" target="_blank" title="We are Cycling UK ">See Here</a><br>
 Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type=%2Frides&location=BB6+7LG&lat=53.7820203&lng=-2.4139344000000165&permitted_gender=true&has_booking_spaces=true&radius=10&with_rides=3&date_from=19%2F04%2F2019&date_to=19%2F07%2F2019" target="_blank" title="Lets Ride (British Cycling) ">See Here</a><br>
@@ -21,10 +21,12 @@ CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" tit
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 
 
-https://www.facebook.com/Tamarahmcphie22
 
 
-## Diabetes Information Tecnologies
+
+## Diabetes Information Technologies
 
 Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" title="Brolis Sensor Technology">See Here</a> (Video)<br>
 Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sensor Technology Web site">See Here</a> (Web site)<br>
+
+## Diabetes News
