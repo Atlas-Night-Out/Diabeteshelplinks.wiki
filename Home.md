@@ -1,4 +1,4 @@
-# Welcome to the Diabetes helpful weblinks wiki!
+# Welcome to the Diabetes helpful web links wiki!
 
 Welcome to the Diabetes helpful links page created to give you an easy one-stop place for helpful Links!
 
