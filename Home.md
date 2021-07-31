@@ -2,7 +2,7 @@
 
 Welcome to the Diabetes helpful links page created to give you an easy one-stop place for helpful Links!<br>
 
-<img src="https://media.giphy.com/media/1KFYwQfB3U3CUoZnuY/giphy.gif" width="100" height="80" /><br>
+<img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="100" height="80" /><br>
 
 ## Web Sites
 
