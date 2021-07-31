@@ -1,6 +1,6 @@
 # Welcome to the Diabetes helpful web links wiki!
 
- created to give you an easy one-stop place for helpful Links! 
+ created to give you an easy one-stop place for helpful Links!
 
 
 <img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="200" height="180" /><br>
@@ -37,4 +37,6 @@ Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring
 ## Diabetes News
 News as it arrive's<br><br>
 
+<p align="center">
 <img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
+</p>
