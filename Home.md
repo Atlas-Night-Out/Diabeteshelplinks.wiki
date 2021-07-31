@@ -2,7 +2,8 @@
 
 Welcome to the Diabetes helpful links page created to give you an easy one-stop place for helpful Links!<br>
 
-<img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" width="40" height="40" />
+<img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" width="40" height="40" /><br>
+
 ## Web Sites
 
 Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
