@@ -35,4 +35,6 @@ Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sens
 Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring-is-cgm-game-changer/" title="Longevity Techology ">See Here</a>Smart tech earring is CGM game-changer<br>
 
 ## Diabetes News
-News as it arrive's
+News as it arrive's<br><br>
+
+<img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="200" height="180" /><br>
