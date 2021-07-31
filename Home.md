@@ -1,6 +1,7 @@
 # Welcome to the Diabetes helpful web links wiki!
 
-Welcome to the Diabetes helpful links page created to give you an easy one-stop place for helpful Links!
+Welcome to the Diabetes helpful links page created to give you an easy one-stop place for helpful Links!<br>
+[Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
 ## Web Sites
 
