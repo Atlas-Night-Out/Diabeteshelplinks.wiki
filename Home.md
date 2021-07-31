@@ -3,8 +3,7 @@
  created to give you an easy one-stop place for helpful Links! 
 
 
-
-<img src="https://media.giphy.com/media/4ntbL8DRVLu98WKx6V/giphy.gif" width="200" height="180" /><img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="200" height="180" /><br>
+<img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="200" height="180" /><br>
 
 ## Web Sites
 
