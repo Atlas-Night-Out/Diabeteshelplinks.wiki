@@ -16,8 +16,7 @@ We are Cycling UK  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhB
 Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type=%2Frides&location=BB6+7LG&lat=53.7820203&lng=-2.4139344000000165&permitted_gender=true&has_booking_spaces=true&radius=10&with_rides=3&date_from=19%2F04%2F2019&date_to=19%2F07%2F2019" target="_blank" title="Lets Ride (British Cycling) ">See Here</a><br>
 Nightscout Reporter <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid=IwAR1z__f2IedJVQAqq1l9dFnsAuoJyXR7Qy1AlDk7gNeCAXrSlnEypqgfZJw
 " target="_blank" title="Tide Pool">See Here</a> (Nightscout Reporter -Your gateway to your Diabetes data)<br>
-
-## Groups
+One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">See Here</a><br>## Groups
 
 Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">See Here</a><br>
 CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">See Here</a><br>
