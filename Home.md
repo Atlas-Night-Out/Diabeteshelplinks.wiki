@@ -37,4 +37,4 @@ Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring
 ## Diabetes News
 News as it arrive's<br><br>
 
-<img src="https://media.giphy.com/media/lNjpNhi82csekMFe3r/giphy.gif" width="200" height="180" /><br>
+<img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
