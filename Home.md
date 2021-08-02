@@ -7,9 +7,7 @@
 
 ## Web Sites
 
-Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
-The UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
-Swim22 - Diabetes.uk <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">See Here</a><br>
+
 Tide Pool <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">See Here</a> (Your gateway to understanding your Diabetes data)<br>
 Riding for Lives <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">See Here</a><br>
 We are Cycling UK  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhBfEiwALE19Sc_JwoxwmKLhSA9Tyz28aN1Ca7CbvZw8D-DSKLPDC6BUOPiW8YiOehoCoh4QAvD_BwE" target="_blank" title="We are Cycling UK ">See Here</a><br>
@@ -17,6 +15,14 @@ Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type
 Nightscout Reporter <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid=IwAR1z__f2IedJVQAqq1l9dFnsAuoJyXR7Qy1AlDk7gNeCAXrSlnEypqgfZJw
 " target="_blank" title="Tide Pool">See Here</a> (Nightscout Reporter -Your gateway to your Diabetes data)<br>
 One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">See Here</a><br>
+
+## Sponsor Web Sites
+
+Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
+The UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
+Swim22 - Diabetes.uk <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">See Here</a><br>
+
+
 
 ## Groups
 
