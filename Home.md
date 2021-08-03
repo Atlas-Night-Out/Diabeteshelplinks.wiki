@@ -22,7 +22,10 @@ Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabet
 The UKWideCycleRide Community - Diabetes.uk <a href="https://cycle.diabetes.org.uk/?gclid=CjwKCAjwgISIBhBfEiwALE19SWE-1-IopgttOT0R5YxKNBT8bZltGZT1-GisxxCK5WcesSfY9yurcRoCHuoQAvD_BwE" target="_blank" title="The #UKWideCycleRide Community - Diabetes Uk">See Here</a><br>
 Swim22 - Diabetes.uk <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">See Here</a><br>
 
+## Sponsor cycling ride events you can join!
 
+
+Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride-the-lights/?fbclid=IwAR2Nu16vjixmeDWUuuqSN3rd3sQsGZDVfo2fqv4kHEIw7CKIBLGebFxi91U" target="_blank" title="Ride The Lights">See Here</a><br>
 
 ## Groups
 
