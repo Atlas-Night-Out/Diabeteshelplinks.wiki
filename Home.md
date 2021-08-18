@@ -20,7 +20,7 @@ One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/"
 
 Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">See Here</a><br>
 Rebble (Pebble) <a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
-Pebble app for iOS <a href="https://apps.apple.com/us/app/pebble/id957997620" target="_blank"> Apple Store</a>
+Pebble app for iOS <a href="https://apps.apple.com/us/app/pebble/id957997620" target="_blank"> Apple Store </a>
 Pebble app for Android <a href="https://www.apkmirror.com/apk/pebble-technology-corp/pebble/pebble-4-4-2-1405-62d45d7d7-endframe-release/pebble-4-4-2-1405-62d45d7d7-endframe-android-apk-download/" target="_blank">APKMirror</a> or <a href="https://apkpure.com/it/pebble/com.getpebble.android.basalt" target="_blank">APKPure</a>.
 
 
