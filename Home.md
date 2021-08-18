@@ -19,6 +19,7 @@ One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/"
 ## Diabetes Watches<br>
 
 Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">See Here</a><br>
+Rebble (Pebble) <a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
 
 ## Sponsor Web Sites
 
@@ -42,7 +43,7 @@ G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
-<a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
+
 
 
 ## Diabetes Information Technologies
