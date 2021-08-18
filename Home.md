@@ -20,6 +20,7 @@ One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/"
 
 Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">See Here</a><br>
 Rebble (Pebble) <a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
+Pebble app for iOS <a href="https://apps.apple.com/us/app/pebble/id957997620" target="_blank"> Apple Store</a>
 
 ## Sponsor Web Sites
 
@@ -60,4 +61,3 @@ News as it arrive's<br><br>
 </p>
 
 
-https://github.com/pebble-dev/wiki/wiki
