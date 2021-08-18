@@ -39,8 +39,10 @@ CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" tit
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">See Here</a><br>
 
-
-
+AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
+Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
+Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
+<a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
 
 
 ## Diabetes Information Technologies
