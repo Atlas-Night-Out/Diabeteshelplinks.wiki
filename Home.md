@@ -22,6 +22,7 @@ Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" ti
 Rebble (Pebble) <a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
 Pebble app for iOS <a href="https://apps.apple.com/us/app/pebble/id957997620" target="_blank"> Apple Store </a>
 Pebble app for Android <a href="https://www.apkmirror.com/apk/pebble-technology-corp/pebble/pebble-4-4-2-1405-62d45d7d7-endframe-release/pebble-4-4-2-1405-62d45d7d7-endframe-android-apk-download/" target="_blank">APKMirror</a> or <a href="https://apkpure.com/it/pebble/com.getpebble.android.basalt" target="_blank">APKPure</a>.
+<a href="https://apps.rebble.io/en_US/search/watchfaces/1?query=nightscout" target="_blank">Nightscout watchfaces</a>
 
 
 
@@ -47,7 +48,7 @@ G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
-<a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a>
+Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a>
 
 
 ## Diabetes Information Technologies
