@@ -16,6 +16,10 @@ Nightscout Reporter <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid
 " target="_blank" title="Tide Pool">See Here</a> (Nightscout Reporter -Your gateway to your Diabetes data)<br>
 One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">See Here</a><br>
 
+## Diabetes Watches<br>
+
+Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">See Here</a><br>
+
 ## Sponsor Web Sites
 
 Diabetes.uk <a href="https://www.diabetes.org.uk/" target="_blank" title="Diabetes Uk Web site">See Here</a><br>
@@ -51,3 +55,6 @@ News as it arrive's<br><br>
 <p align="center">
 <img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
 </p>
+
+
+https://github.com/pebble-dev/wiki/wiki
