@@ -43,7 +43,7 @@ G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
-
+<a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a>
 
 
 ## Diabetes Information Technologies
