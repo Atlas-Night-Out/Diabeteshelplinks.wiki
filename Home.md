@@ -56,6 +56,9 @@ Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" t
 Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sensor Technology Web site">See Here</a> (Web site)<br>
 Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring-is-cgm-game-changer/" title="Longevity Techology ">See Here</a>Smart tech earring is CGM game-changer<br>
 
+## xdrip (software that runs your CGM's)
+Cyb-Netic xDrip-plus wiki <a href="https://github.com/Atlas-Night-Out/xDrip-plus/wiki" title="Cyb-Netic xDrip-plus wiki">See Here</a> (Video)<br>
+
 ## Diabetes News
 News as it arrive's<br><br>
 
