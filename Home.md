@@ -50,6 +50,7 @@ AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/293255
 Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a><br>
 Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a><br>
 Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/boldwithinsulin/" target="_blank"> Juicebox Podcast: Type 1 Diabetes</a><br>
+Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
 
 ## Diabetes Information Technologies
 
