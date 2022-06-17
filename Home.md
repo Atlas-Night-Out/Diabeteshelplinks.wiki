@@ -48,7 +48,7 @@ G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages
 
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
 Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a>
-
+Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a>
 
 ## Diabetes Information Technologies
 
