@@ -47,8 +47,9 @@ Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here<
 G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">See Here</a><br>
 
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
-Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a>
-Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a>
+Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a><br>
+Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a><br>
+Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/boldwithinsulin/" target="_blank"> Juicebox Podcast: Type 1 Diabetes</a><br>
 
 ## Diabetes Information Technologies
 
