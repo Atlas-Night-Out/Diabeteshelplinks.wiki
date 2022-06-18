@@ -11,15 +11,16 @@ JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gc
 
 Tide Pool: <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">Tide Pool</a> (Your gateway to understanding your Diabetes data)<br>
 
-Riding for Lives <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">See Here</a><br>
+Riding for Lives: <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">Riding for Lives</a><br>
 
-We are Cycling UK  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhBfEiwALE19Sc_JwoxwmKLhSA9Tyz28aN1Ca7CbvZw8D-DSKLPDC6BUOPiW8YiOehoCoh4QAvD_BwE" target="_blank" title="We are Cycling UK ">See Here</a><br>
+We are Cycling UK:  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhBfEiwALE19Sc_JwoxwmKLhSA9Tyz28aN1Ca7CbvZw8D-DSKLPDC6BUOPiW8YiOehoCoh4QAvD_BwE" target="_blank" title="We are Cycling UK ">We are Cycling UK:</a><br>
 
-Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type=%2Frides&location=BB6+7LG&lat=53.7820203&lng=-2.4139344000000165&permitted_gender=true&has_booking_spaces=true&radius=10&with_rides=3&date_from=19%2F04%2F2019&date_to=19%2F07%2F2019" target="_blank" title="Lets Ride (British Cycling) ">See Here</a><br>
+Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type=%2Frides&location=BB6+7LG&lat=53.7820203&lng=-2.4139344000000165&permitted_gender=true&has_booking_spaces=true&radius=10&with_rides=3&date_from=19%2F04%2F2019&date_to=19%2F07%2F2019" target="_blank" title="Lets Ride (British Cycling) ">Lets Ride (British Cycling)</a><br>
 
-Nightscout Reporter <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid=IwAR1z__f2IedJVQAqq1l9dFnsAuoJyXR7Qy1AlDk7gNeCAXrSlnEypqgfZJw
+Nightscout Reporter: <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid=IwAR1z__f2IedJVQAqq1l9dFnsAuoJyXR7Qy1AlDk7gNeCAXrSlnEypqgfZJw
 " target="_blank" title="Tide Pool">See Here</a> (Nightscout Reporter -Your gateway to your Diabetes data)<br>
-One million step Challenge - Diabetes UK <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">See Here</a><br>
+
+One million step Challenge - Diabetes UK: <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">One million step Challenge - Diabetes UK</a><br>
 
 ## Diabetes Watches<br>
 
