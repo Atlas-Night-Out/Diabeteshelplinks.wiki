@@ -88,6 +88,9 @@ Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/43552655661
 
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
 
+Freestyle Libre Users: <a href="https://www.facebook.com/groups/847425671954383" target="_blank"> Freestyle Libre Users</a><br>
+
+
 ## CGM (Continuous Glucose Monitoring)
 
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
@@ -132,6 +135,9 @@ Nightscout Setup: <a href="https://atlas-night-out.github.io/my-project/user-gui
 
 ## Diabetes News
 News as it arrive's<br><br>
+
+## email me!
+If you see or get any links not working or you have a link you'd like me to add please email me at diabetes.uk@outlook.com
 
 <p align="center">
 <img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
