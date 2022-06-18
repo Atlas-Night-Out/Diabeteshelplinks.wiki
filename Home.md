@@ -41,16 +41,16 @@ Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride
 
 ## Facebook Groups
 
-Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">See Here</a><br>
+Swim22:  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">Swim22</a><br>
 
-CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">See Here</a><br>
+CGM in the Cloud: <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">CGM in the Cloud</a><br>
 
-Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
-G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">See Here</a><br>
+Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
+G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">Xdrip</a><br>
 
-AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
+AndroidAPS: <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">AndroidAPS</a><br>
 
-Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a><br>
+Loop: <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop</a><br>
 
 Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a><br>
 
@@ -73,6 +73,10 @@ Dexcom G7: <a href="https://www.facebook.com/groups/235546917779339" target="_bl
 Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/435526556616007" target="_blank"> Diabetes UK Cycling Heroes</a><br>
 
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
+
+CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
+
+Omnipod-5, Horizon & DexCom Closed Loop System: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> Omnipod-5, Horizon & DexCom Closed Loop System</a><br>
 
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
 
