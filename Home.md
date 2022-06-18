@@ -70,6 +70,8 @@ Loop: <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> 
 
 Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a><br>
 
+The Diabetic Lounge UK: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/1761470610745826" target="_blank"> The Diabetic Lounge UK</a><br>
+
 Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/boldwithinsulin/" target="_blank"> Juicebox Podcast: Type 1 Diabetes</a><br>
 
 Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
