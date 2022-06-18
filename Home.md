@@ -94,6 +94,13 @@ Omnipod-5, Horizon & DexCom Closed Loop System: <a href="https://www.facebook.co
 
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
 
+Dana R/Rs users UK Europe & worldwide: <a href="https://www.facebook.com/groups/866934546825995" target="_blank"> Dana R/Rs users UK Europe & worldwide</a><br>
+
+Tandem T-Slim X2 users: <a href="https://www.facebook.com/groups/2258338087737691" target="_blank"> Tandem T-Slim X2 users</a><br>
+
+Medtronic, Tslim, Omnipod Pumps: <a href="https://www.facebook.com/groups/137477019732091" target="_blank"> Medtronic, Tslim, Omnipod Pumps</a><br>
+
+Medtronic 770G and 780G support group and beyond: <a href="https://www.facebook.com/groups/262289741599090" target="_blank"> Medtronic 770G and 780G support group and beyond </a><br>
 
 ## Diabetes Information Technologies
 
