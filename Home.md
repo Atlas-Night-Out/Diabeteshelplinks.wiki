@@ -69,7 +69,7 @@ Hope to have more soon!
 
 Swim22:  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">Swim22</a><br>
 
-UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="UK Wide Cycle Ride - Diabetes UK">UK Wide Cycle Ride - Diabetes UK</a><br>
+UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="UK Wide Cycle Ride - Diabetes UK"> UK Wide Cycle Ride - Diabetes UK</a><br>
 
 Sporty Diabetic Type1's:  <a href="https://www.facebook.com/groups/SportyT1" title="Sporty Diabetic Type1's"> Sporty Diabetic Type1's</a><br>
 
@@ -78,6 +78,8 @@ CGM in the Cloud: <a href="https://www.facebook.com/groups/cgm in the cloud/" ti
 Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">Xdrip</a><br>
 
 G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">G-Watch app</a><br>
+
+JDRF San Diego Ride to Cure Diabetes:  <a href="https://www.facebook.com/groups/jdrfsdridetocurediabetes" title="JDRF San Diego Ride to Cure Diabetes"> JDRF San Diego Ride to Cure Diabetes</a><br>
 
 AndroidAPS: <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">AndroidAPS</a><br>
 
