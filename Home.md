@@ -41,7 +41,7 @@ Pebble Nightscout Watch Faces <a href="https://apps.rebble.io/en_US/search/watch
 
 Pebble with Loop <a href="https://loopkit.github.io/loopdocs/nightscout/pebble/" target="_blank">Pebble Watchface,</a> for <a href="https://androidaps.readthedocs.io/en/latest/Configuration/Watchfaces.html#pebble" target="_blank">AndroidAPS</a> and <a href="https://github.com/mddub/pancreabble" target="_blank">FreeAPS</a>.
 
-Fitbit Versa 2 Users Group: <a href="https://www.diabetes.org.uk/" target="_blank" title="Fitbit Versa 2 Users Group">Fitbit Versa 2 Users Group</a><br>
+Fitbit Versa 2 Users Group: <a href="https://www.facebook.com/groups/fitbitversa2" target="_blank" title="Fitbit Versa 2 Users Group">Fitbit Versa 2 Users Group</a><br>
 
 
 
