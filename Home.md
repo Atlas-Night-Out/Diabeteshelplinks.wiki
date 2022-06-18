@@ -55,9 +55,11 @@ Diabetes UK Month of Miles Challenge: <a href="https://swim22.diabetes.org.uk/" 
 
 JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gclid=CjwKCAjw77WVBhBuEiwAJ-YoJMKWGEHD9mZVCQJ6g2XTwbkuIU6fRSgAbHjncLVcvIfGbzb8obeFSBoCBBgQAvD_BwE" target="_blank" title="Tide Pool">JDRF</a><br>
 
-## Sponsor cycling ride events you can join!
+## Sponsor cycling ride Swimming and Walking events you can join!
 
 JDRF Cycling Events:  <a href="https://jdrf.org.uk/get-involved/fundraise/events/?event_cat=cycle-rides#postFilter" title="JDRF Cycling Events">JDRF Cycling Events</a><br>
+
+Swim22: <ahref="C:\Users\lanca\StudioProjects\my-project_backup_18_June_2022\docs\user-guide" title="Swim22">Swim22</a><br>
 
 Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride-the-lights/?fbclid=IwAR2Nu16vjixmeDWUuuqSN3rd3sQsGZDVfo2fqv4kHEIw7CKIBLGebFxi91U" target="_blank" title="Ride The Lights">See Here</a><br>
 
@@ -67,12 +69,13 @@ Hope to have more soon!
 
 Swim22:  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">Swim22</a><br>
 
-UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="Swim22">UK Wide Cycle Ride - Diabetes UK</a><br>
+UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="UK Wide Cycle Ride - Diabetes UK">UK Wide Cycle Ride - Diabetes UK</a><br>
 
 CGM in the Cloud: <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">CGM in the Cloud</a><br>
 
-Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
-G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">Xdrip</a><br>
+Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">Xdrip</a><br>
+
+G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">G-Watch app</a><br>
 
 AndroidAPS: <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">AndroidAPS</a><br>
 
@@ -126,8 +129,13 @@ Medtronic 770G and 780G support group and beyond: <a href="https://www.facebook.
 ## Diabetes Information Technologies
 
 Brolis Sensor Technology <a href="https://www.youtube.com/watch?v=Nu9rQ-HwVFU" title="Brolis Sensor Technology">See Here</a> (Video)<br>
+
 Brolis Sensor Technology <a href="https://brolis-sensor.com/" title="Brolis Sensor Technology Web site">See Here</a> (Web site)<br>
+
 Longevity Techology <a href="https://www.longevity.technology/smart-tech-earring-is-cgm-game-changer/" title="Longevity Techology ">See Here</a>Smart tech earring is CGM game-changer<br>
+
+Bionic Wookiee: <a href="https://bionicwookiee.com/2021/05/27/anubis-developments/?fbclid=IwAR1zLQ5adZQYcYPSvjbA3Hh2vNZkKMkET-DxSQpERxHc4QOPU1Itcd7pNac" target="_blank" title="Bionic Wookiee">Bionic Wookiee</a><br>
+
 
 ## xdrip - Wiki
 
