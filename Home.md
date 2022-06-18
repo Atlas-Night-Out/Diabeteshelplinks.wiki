@@ -17,6 +17,8 @@ We are Cycling UK:  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBh
 
 Lets Ride (British Cycling)  <a href="https://www.letsride.co.uk/rides?find_type=%2Frides&location=BB6+7LG&lat=53.7820203&lng=-2.4139344000000165&permitted_gender=true&has_booking_spaces=true&radius=10&with_rides=3&date_from=19%2F04%2F2019&date_to=19%2F07%2F2019" target="_blank" title="Lets Ride (British Cycling) ">Lets Ride (British Cycling)</a><br>
 
+Omnipod: <a href="https://www.omnipod.com/en-gb" target="_blank"> Omnipod</a><br>
+
 Nightscout Reporter: <a href="https://nightscout-reporter.zreptil.de/beta/?fbclid=IwAR1z__f2IedJVQAqq1l9dFnsAuoJyXR7Qy1AlDk7gNeCAXrSlnEypqgfZJw
 " target="_blank" title="Tide Pool">See Here</a> (Nightscout Reporter -Your gateway to your Diabetes data)<br>
 
@@ -74,11 +76,7 @@ Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" targ
 
 Dexcom Users: <a href="https://www.facebook.com/groups/1691039397784554" target="_blank"> Dexcom Users</a><br>
 
-Omnipod users: <a href="https://www.facebook.com/groups/169768006383549" target="_blank"> Omnipod users</a><br>
-
 Nightscout UK: <a href="https://www.facebook.com/groups/nightscoutUK" target="_blank"> Nightscout UK</a><br>
-
-Omnipy / Omnicore Support Group: <a href="https://www.facebook.com/groups/2141146659318874" target="_blank"> Omnipy / Omnicore Support Group</a><br>
 
 Diabetes 101 for Beginners: <a href="https://www.facebook.com/groups/252995116355123" target="_blank"> Diabetes 101 for Beginners</a><br>
 
@@ -88,13 +86,19 @@ Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/43552655661
 
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
 
-CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
+## CGM (Continuous Glucose Monitoring)
 
-Omnipod-5, Horizon & DexCom Closed Loop System: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> Omnipod-5, Horizon & DexCom Closed Loop System</a><br>
+CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
 
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
 
 ## Pumps
+
+Omnipod users: <a href="https://www.facebook.com/groups/169768006383549" target="_blank"> Omnipod users</a><br>
+
+Omnipy / Omnicore Support Group: <a href="https://www.facebook.com/groups/2141146659318874" target="_blank"> Omnipy / Omnicore Support Group</a><br>
+
+Omnipod-5, Horizon & DexCom Closed Loop System: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> Omnipod-5, Horizon & DexCom Closed Loop System</a><br>
 
 Dana R/Rs users UK Europe & worldwide: <a href="https://www.facebook.com/groups/866934546825995" target="_blank"> Dana R/Rs users UK Europe & worldwide</a><br>
 
@@ -102,7 +106,7 @@ Tandem T-Slim X2 users: <a href="https://www.facebook.com/groups/225833808773769
 
 Medtronic, Tslim, Omnipod Pumps: <a href="https://www.facebook.com/groups/137477019732091" target="_blank"> Medtronic, Tslim, Omnipod Pumps</a><br>
 
-Medtronic 770G and 780G support group and beyond: <a href="https://www.facebook.com/groups/262289741599090" target="_blank"> Medtronic 770G and 780G support group and beyond </a><br>
+Medtronic 770G and 780G support group and beyond: <a href="https://www.facebook.com/groups/262289741599090" target="_blank"> Medtronic 770G and 780G support group and beyond </a><br><br>
 
 ## Diabetes Information Technologies
 
