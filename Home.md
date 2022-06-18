@@ -11,6 +11,8 @@ JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gc
 
 Tide Pool: <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">Tide Pool</a> (Your gateway to understanding your Diabetes data)<br>
 
+The Diabetic Way: <a href="https://www.thediabeticway.co.uk/index.php/en/homedecom-topmenu" target="_blank" title="The Diabetic Way">The Diabetic Way</a><br>
+
 Riding for Lives: <a href="https://staging2.riding4lives.uk/?fbclid=IwAR3mifb-ZE5o5-aZjzvbZuuVnF0KDuQO5Go8Mt6j1Wp-XbTr_7BimK52By0" title="Riding for lives">Riding for Lives</a><br>
 
 We are Cycling UK:  <a href="https://www.cyclinguk.org/join?gclid=CjwKCAjwgISIBhBfEiwALE19Sc_JwoxwmKLhSA9Tyz28aN1Ca7CbvZw8D-DSKLPDC6BUOPiW8YiOehoCoh4QAvD_BwE" target="_blank" title="We are Cycling UK ">We are Cycling UK:</a><br>
