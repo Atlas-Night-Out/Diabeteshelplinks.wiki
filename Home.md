@@ -22,12 +22,17 @@ Nightscout Reporter: <a href="https://nightscout-reporter.zreptil.de/beta/?fbcli
 
 One million step Challenge - Diabetes UK: <a href="https://step.diabetes.org.uk/" target="_blank" title="One million step Challenge - Diabetes Uk">One million step Challenge - Diabetes UK</a><br>
 
+Freestyle Libre: <a href="https://www.freestylelibre.co.uk/libre/" target="_blank" title="Freestyle Libre">Freestyle Libre</a><br>
+
 ## Diabetes Watches<br>
 
-Pebble Wiki <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">See Here</a><br>
+Pebble Wiki: <a href="https://github.com/pebble-dev/wiki/wiki" target="_blank" title="pebble Wiki">Pebble Wiki</a><br>
+
 Rebble (Pebble) <a href="https://rebble.io/" target="_blank">rebble.io.</a><br>
+
 Pebble app for iOS <a href="https://apps.apple.com/us/app/pebble/id957997620" target="_blank"> Apple Store </a>
 Pebble app for Android <a href="https://www.apkmirror.com/apk/pebble-technology-corp/pebble/pebble-4-4-2-1405-62d45d7d7-endframe-release/pebble-4-4-2-1405-62d45d7d7-endframe-android-apk-download/" target="_blank">APKMirror</a> or <a href="https://apkpure.com/it/pebble/com.getpebble.android.basalt" target="_blank">APKPure</a>.<br>
+
 Pebble Nightscout Watch Faces <a href="https://apps.rebble.io/en_US/search/watchfaces/1?query=nightscout" target="_blank">Nightscout watchfaces</a><br>
 Pebble with Loop <a href="https://loopkit.github.io/loopdocs/nightscout/pebble/" target="_blank">Pebble Watchface,</a> for <a href="https://androidaps.readthedocs.io/en/latest/Configuration/Watchfaces.html#pebble" target="_blank">AndroidAPS</a> and <a href="https://github.com/mddub/pancreabble" target="_blank">FreeAPS</a>.
 
