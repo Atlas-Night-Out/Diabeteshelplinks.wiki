@@ -42,16 +42,40 @@ Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride
 ## Facebook Groups
 
 Swim22  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">See Here</a><br>
+
 CGM in the Cloud <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">See Here</a><br>
+
 Xdrip <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
 G-Watch app <a href= "https://www.facebook.com/groups/304670184064267/?ref=pages_group_cta/" title="SamsungG-Watch app">See Here</a><br>
 
 AndroidAPS <a href="https://www.facebook.com/groups/AndroidAPSUsers/posts/2932550243633040" title="AndroidAPS">See Here</a><br>
+
 Loop <a href="https://www.facebook.com/groups/TheLoopedGroup" target="_blank"> Loop,</a><br>
+
 Parents of Children with Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/104811746342626" target="_blank"> Parents of Children with Type 1 Diabetes</a><br>
+
 Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/boldwithinsulin/" target="_blank"> Juicebox Podcast: Type 1 Diabetes</a><br>
+
 Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
+
+Dexcom Users: <a href="https://www.facebook.com/groups/1691039397784554" target="_blank"> Dexcom Users</a><br>
+
 Omnipod users: <a href="https://www.facebook.com/groups/169768006383549" target="_blank"> Omnipod users</a><br>
+
+Nightscout UK: <a href="https://www.facebook.com/groups/nightscoutUK" target="_blank"> Nightscout UK</a><br>
+
+Omnipy / Omnicore Support Group: <a href="https://www.facebook.com/groups/2141146659318874" target="_blank"> Omnipy / Omnicore Support Group</a><br>
+
+Diabetes 101 for Beginners: <a href="https://www.facebook.com/groups/252995116355123" target="_blank"> Diabetes 101 for Beginners</a><br>
+
+Dexcom G7: <a href="https://www.facebook.com/groups/235546917779339" target="_blank"> Dexcom G7</a><br>
+
+Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/435526556616007" target="_blank"> Diabetes UK Cycling Heroes</a><br>
+
+You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
+
+CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
+
 
 ## Diabetes Information Technologies
 
