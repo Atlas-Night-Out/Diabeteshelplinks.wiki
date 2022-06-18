@@ -59,7 +59,7 @@ JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gc
 
 JDRF Cycling Events:  <a href="https://jdrf.org.uk/get-involved/fundraise/events/?event_cat=cycle-rides#postFilter" title="JDRF Cycling Events">JDRF Cycling Events</a><br>
 
-Swim22: <a href="C:\Users\lanca\StudioProjects\my-project_backup_18_June_2022\docs\user-guide" target="_blank" title="Swim22">Swim22</a><br>
+Swim22:<ahref="C:\Users\lanca\StudioProjects\my-project_backup_18_June_2022\docs\user-guide" target="_blank" title="Swim22">Swim22</a><br>
 
 Ride The Lights: <a href="https://www.visitblackpool.com/things-to-do/events/ride-the-lights/?fbclid=IwAR2Nu16vjixmeDWUuuqSN3rd3sQsGZDVfo2fqv4kHEIw7CKIBLGebFxi91U" target="_blank" title="Ride The Lights">Ride The Lights</a><br>
 
