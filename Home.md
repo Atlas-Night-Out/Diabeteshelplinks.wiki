@@ -51,6 +51,8 @@ The UKWideCycleRide Community - Diabetes.uk: <a href="https://cycle.diabetes.org
 
 Swim22 - Diabetes.uk: <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Swim22 - Diabetes Uk">Swim22 - Diabetes.uk</a><br>
 
+Diabetes UK Month of Miles Challenge: <a href="https://swim22.diabetes.org.uk/" target="_blank" title="Diabetes UK Month of Miles Challenge"> Diabetes UK Month of Miles Challenge</a><br>
+
 ## Sponsor cycling ride events you can join!
 Hope to have more soon!
 
