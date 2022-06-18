@@ -57,7 +57,7 @@ Diabetes UK Month of Miles Challenge: <a href="https://swim22.diabetes.org.uk/" 
 
 JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gclid=CjwKCAjw77WVBhBuEiwAJ-YoJMKWGEHD9mZVCQJ6g2XTwbkuIU6fRSgAbHjncLVcvIfGbzb8obeFSBoCBBgQAvD_BwE" target="_blank" title="JDRF">JDRF</a><br>
 
-## Sponsor cycling ride Swimming and Walking events you can join!
+## Sponsor cycling ride's, Swimming and Walking Events you can join!
 
 JDRF Cycling Events:  <a href="https://jdrf.org.uk/get-involved/fundraise/events/?event_cat=cycle-rides#postFilter" title="JDRF Cycling Events">JDRF Cycling Events</a><br>
 
