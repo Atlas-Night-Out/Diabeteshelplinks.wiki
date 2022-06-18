@@ -110,6 +110,8 @@ Freestyle Libre Users: <a href="https://www.facebook.com/groups/847425671954383"
 
 Dexcom G7: <a href="https://www.facebook.com/groups/235546917779339" target="_blank"> Dexcom G7</a><br>
 
+LIBRE & DEXCOM CGM D.I.Y DIABETIC REBELS: <a href="https://www.facebook.com/groups/528436247518366" target="_blank"> LIBRE & DEXCOM CGM D.I.Y DIABETIC REBELS</a><br>
+
 ## Pumps
 
 Omnipod users: <a href="https://www.facebook.com/groups/169768006383549" target="_blank"> Omnipod users</a><br>
