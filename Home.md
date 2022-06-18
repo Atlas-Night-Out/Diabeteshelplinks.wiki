@@ -59,10 +59,9 @@ JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gc
 
 JDRF Cycling Events:  <a href="https://jdrf.org.uk/get-involved/fundraise/events/?event_cat=cycle-rides#postFilter" title="JDRF Cycling Events">JDRF Cycling Events</a><br>
 
-Hope to have more soon!
-
-
 Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride-the-lights/?fbclid=IwAR2Nu16vjixmeDWUuuqSN3rd3sQsGZDVfo2fqv4kHEIw7CKIBLGebFxi91U" target="_blank" title="Ride The Lights">See Here</a><br>
+
+Hope to have more soon!
 
 ## Facebook Groups
 
