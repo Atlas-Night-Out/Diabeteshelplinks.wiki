@@ -71,6 +71,8 @@ Swim22:  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">Swim2
 
 UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="UK Wide Cycle Ride - Diabetes UK">UK Wide Cycle Ride - Diabetes UK</a><br>
 
+Sporty Diabetic Type1's:  <a href="https://www.facebook.com/groups/693788144706854" title="Sporty Diabetic Type1's"> Sporty Diabetic Type1's</a><br>
+
 CGM in the Cloud: <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">CGM in the Cloud</a><br>
 
 Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">Xdrip</a><br>
