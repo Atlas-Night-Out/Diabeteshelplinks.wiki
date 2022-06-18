@@ -59,6 +59,8 @@ Ride The Lights <a href="https://www.visitblackpool.com/things-to-do/events/ride
 
 Swim22:  <a href="https://www.facebook.com/Tamarahmcphie22" title="Swim22">Swim22</a><br>
 
+UK Wide Cycle Ride - Diabetes UK:  <a href="https://www.facebook.com/groups/693788144706854" title="Swim22">UK Wide Cycle Ride - Diabetes UK</a><br>
+
 CGM in the Cloud: <a href="https://www.facebook.com/groups/cgm in the cloud/" title="CGM in the Cloud">CGM in the Cloud</a><br>
 
 Xdrip: <a href="https://www.facebook.com/groups/xDripG5/" title="Xdrip">See Here</a><br>
@@ -74,28 +76,28 @@ The Diabetic Lounge UK: Type 1 Diabetes - Group <a href="https://www.facebook.co
 
 Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/groups/boldwithinsulin/" target="_blank"> Juicebox Podcast: Type 1 Diabetes</a><br>
 
-Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
-
-Dexcom Users: <a href="https://www.facebook.com/groups/1691039397784554" target="_blank"> Dexcom Users</a><br>
-
 Nightscout UK: <a href="https://www.facebook.com/groups/nightscoutUK" target="_blank"> Nightscout UK</a><br>
 
 Diabetes 101 for Beginners: <a href="https://www.facebook.com/groups/252995116355123" target="_blank"> Diabetes 101 for Beginners</a><br>
-
-Dexcom G7: <a href="https://www.facebook.com/groups/235546917779339" target="_blank"> Dexcom G7</a><br>
 
 Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/435526556616007" target="_blank"> Diabetes UK Cycling Heroes</a><br>
 
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
 
-Freestyle Libre Users: <a href="https://www.facebook.com/groups/847425671954383" target="_blank"> Freestyle Libre Users</a><br>
-
 
 ## CGM (Continuous Glucose Monitoring)
 
+Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
+
+Dexcom Users: <a href="https://www.facebook.com/groups/1691039397784554" target="_blank"> Dexcom Users</a><br>
+
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
 
 CGMitC Off Topic #T1DIY: <a href="https://www.facebook.com/groups/CGMITCOFFTOPIC" target="_blank"> CGMitC Off Topic #T1DIY</a><br>
+
+Freestyle Libre Users: <a href="https://www.facebook.com/groups/847425671954383" target="_blank"> Freestyle Libre Users</a><br>
+
+Dexcom G7: <a href="https://www.facebook.com/groups/235546917779339" target="_blank"> Dexcom G7</a><br>
 
 ## Pumps
 
