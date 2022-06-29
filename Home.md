@@ -95,7 +95,7 @@ Juicebox Podcast: Type 1 Diabetes - Group <a href="https://www.facebook.com/grou
 
 Nightscout UK: <a href="https://www.facebook.com/groups/nightscoutUK" target="_blank"> Nightscout UK</a><br>
 
-Diabetes 101 for Beginners: Avoid!
+Diabetes 101 for Beginners: <a href="" target="_blank"> Diabetes 101 for Beginners - Avoid!</a><br>
 
 Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/435526556616007" target="_blank"> Diabetes UK Cycling Heroes</a><br>
 
