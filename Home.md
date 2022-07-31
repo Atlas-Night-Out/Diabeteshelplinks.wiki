@@ -9,7 +9,7 @@
 
 JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gclid=CjwKCAjw77WVBhBuEiwAJ-YoJMKWGEHD9mZVCQJ6g2XTwbkuIU6fRSgAbHjncLVcvIfGbzb8obeFSBoCBBgQAvD_BwE" target="_blank" title="Tide Pool">JDRF</a><br>
 
-Tide Pool: <a href="https://www.tidepool.org/" target="_blank" title="Tide Pool">Tide Pool</a> (Your gateway to understanding your Diabetes data)<br>
+TidePool: <a href="https://www.tidepool.org/" target="_blank" title="TidePool">Tide Pool</a> (Your gateway to understanding your Diabetes data)<br>
 
 The Diabetic Way: <a href="https://www.thediabeticway.co.uk/index.php/en/homedecom-topmenu" target="_blank" title="The Diabetic Way">The Diabetic Way</a><br>
 
