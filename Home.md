@@ -7,9 +7,15 @@
 
 ## Web Sites
 
-JDRF: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gclid=CjwKCAjw77WVBhBuEiwAJ-YoJMKWGEHD9mZVCQJ6g2XTwbkuIU6fRSgAbHjncLVcvIfGbzb8obeFSBoCBBgQAvD_BwE" target="_blank" title="JDRF - UK">JDRF</a><br>
+JDRF - UK: <a href="https://jdrf.org.uk/information-support/about-type-1-diabetes/?gclid=CjwKCAjw77WVBhBuEiwAJ-YoJMKWGEHD9mZVCQJ6g2XTwbkuIU6fRSgAbHjncLVcvIfGbzb8obeFSBoCBBgQAvD_BwE" target="_blank" title="JDRF - UK">JDRF - UK</a><br>
 
-JDRF: <a href="https://www.jdrf.nl/" target="_blank" title="JDRF - Netherlands - UK">JDRF - Netherlands</a><br>
+JDRF - Netherlands: <a href="https://www.jdrf.nl/" target="_blank" title="JDRF - Netherlands - UK">JDRF - Netherlands</a><br>
+
+JDRF - International: <a href="https://www.jdrf.org/" target="_blank" title="JDRF - International">JDRF - International</a><br>
+
+JDRF - Australia: <a href="https://jdrf.org.au/" target="_blank" title="JDRF - Australia">JDRF - Australia</a><br>
+
+JDRF - Israel: <a href="https://jdrf.org.il/" target="_blank" title="JDRF - Israel">JDRF - Israel</a><br>
 
 TidePool: <a href="https://www.tidepool.org/" target="_blank" title="TidePool">TidePool</a> (Your gateway to understanding your Diabetes data)<br>
 
