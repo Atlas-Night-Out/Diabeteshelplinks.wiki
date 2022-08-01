@@ -103,7 +103,7 @@ Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/43552655661
 
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
 
-Github<br>
+Github:<br>
 Nightscout Raspberry Pi Setup: <a href="https://github.com/sdracerunner/scratch/blob/master/nightscout_rpi_setup.md?fbclid=IwAR2u7O7M_zhyIYg93g8YO387ARNT5vEjhBKr7TUT2ynOD3etUeOfWSFJ-KU" target="_blank">Nightscout Raspberry Pi Setup</a><br>
 
 ## CGM (Continuous Glucose Monitoring)
