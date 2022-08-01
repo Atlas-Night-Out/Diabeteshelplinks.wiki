@@ -104,7 +104,7 @@ Diabetes UK Cycling Heroes: <a href="https://www.facebook.com/groups/43552655661
 You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/groups/245031082351346" target="_blank"> You know you're a Type 1 Diabetic when...</a><br>
 
 ## Github:<br>
-Nightscout Raspberry Pi Setup: <a href="https://github.com/sdracerunner/scratch/blob/master/nightscout_rpi_setup.md?fbclid=IwAR2u7O7M_zhyIYg93g8YO387ARNT5vEjhBKr7TUT2ynOD3etUeOfWSFJ-KU" target="_blank">Nightscout Raspberry Pi Setup</a><br>
+Nightscout Raspberry Pi Setup: <a href="https://github.com/sdracerunner/scratch/blob/master/nightscout_rpi_setup.md?fbclid=IwAR2u7O7M_zhyIYg93g8YO387ARNT5vEjhBKr7TUT2ynOD3etUeOfWSFJ-KU" target="_blank">Nightscout Raspberry Pi Setup</a><br><br>
 
 ## CGM (Continuous Glucose Monitoring)
 
@@ -167,7 +167,7 @@ Nightscout Setup: <a href="https://atlas-night-out.github.io/my-project/user-gui
 News as it arrive's<br><br>
 
 ## email me!
-If you see or get any links not working or you have a link you'd like me to add please email me at diabetes.uk@outlook.com
+If you see or get any links not working or you have a link you'd like me to add please [Contact Us](mailto:diabetes.uk@outlook.com)
 
 <p align="center">
 <img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
