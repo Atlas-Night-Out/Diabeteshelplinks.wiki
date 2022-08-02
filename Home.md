@@ -117,6 +117,8 @@ Nightscout Raspberry Pi Setup: <a href="https://github.com/sdracerunner/scratch/
 
 Apple Watch Nightguard: <a href="https://github.com/nightscout/nightguard" target="_blank">Apple Watch Nightguard</a><br><br>
 
+Nightscout - cgm-remote-monitor: <a href="https://github.com/nightscout/cgm-remote-monitor" target="_blank">Nightscout - cgm-remote-monitor</a><br><br>
+
 ## CGM (Continuous Glucose Monitoring)
 
 Dexcom CGM Users: <a href="https://www.facebook.com/groups/268385496689037" target="_blank"> Dexcom CGM Users</a><br>
