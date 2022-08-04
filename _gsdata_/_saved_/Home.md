@@ -113,11 +113,20 @@ You know you're a Type 1 Diabetic when...: <a href="https://www.facebook.com/gro
 
 ## Github Repositories<br>
 
-Nightscout Raspberry Pi Setup: <a href="https://github.com/sdracerunner/scratch/blob/master/nightscout_rpi_setup.md?fbclid=IwAR2u7O7M_zhyIYg93g8YO387ARNT5vEjhBKr7TUT2ynOD3etUeOfWSFJ-KU" target="_blank">Nightscout Raspberry Pi Setup</a><br><br>
+M5_NightscoutMon: <a href="https://github.com/mlukasek/M5_NightscoutMon" target="_blank">M5_NightscoutMon</a><br><br>
 
 Apple Watch Nightguard: <a href="https://github.com/nightscout/nightguard" target="_blank">Apple Watch Nightguard</a><br><br>
 
 Nightscout - cgm-remote-monitor: <a href="https://github.com/nightscout/cgm-remote-monitor" target="_blank">Nightscout - cgm-remote-monitor</a><br><br>
+
+Nightscout - cgm-remote-monitor: <a href="https://github.com/nightscout/cgm-remote-monitor" target="_blank">Nightscout - cgm-remote-monitor</a><br><br>
+
+
+## Github Wiki's<br>
+
+Welcome to the Diabetes helpful web links wiki!: <a href="https://github.com/Atlas-Night-Out/Diabeteshelplinks/wiki" target="_blank" title="Welcome to the Diabetes helpful web links wiki!">Welcome to the Diabetes helpful web links wiki!</a><br>
+
+M5_NightscoutMon: <a href="https://github.com/mlukasek/M5_NightscoutMon/wiki" target="_blank">M5_NightscoutMon</a><br><br>
 
 ## CGM (Continuous Glucose Monitoring)
 
@@ -176,8 +185,14 @@ Nightscout Setup: <a href="https://atlas-night-out.github.io/my-project/user-gui
 
 
 
-## Diabetes News
+## Diabetes News2
 News as it arrive's<br><br>
+
+<a href="https://www.thetimes.co.uk/article/ef0a6e1e-11ce-11ed-b5dc-213f5c972cc4?shareToken=0d704635d470ac18ebfc291e5698be39" target="_blank">
+  <img width="auto" height="auto" border="0" align="center"  src=" /docs/Helpful/Docs/img/Diabetes News/_methode_times_prod_web_bin_731fcb92-11d2-11ed-b5dc-213f5c972cc4.jpg" title="Diabetes patients win access to ‘life-changing’ Dexcom gadget"/>
+</a><br><br>
+
+Diabetes patients win access to ‘life-changing’ Dexcom gadget: <a href="https://www.thetimes.co.uk/article/ef0a6e1e-11ce-11ed-b5dc-213f5c972cc4?shareToken=0d704635d470ac18ebfc291e5698be39">Diabetes patients win access to ‘life-changing’ Dexcom gadget</a> (Great News for Diabetic in the UK - I've been fighting for this for 6 years! )<br><br>
 
 ## email me!
 If you see or get any links not working or you have a link you'd like me to add please [Contact Us](mailto:diabetes.uk@outlook.com)
@@ -187,3 +202,19 @@ If you see or get any links not working or you have a link you'd like me to add 
 </p>
 
 
+
+<!-- 
+Links with image in!
+Diabetes patients win access to ‘life-changing’ Dexcom gadget: <a href="https://www.thetimes.co.uk/article/ef0a6e1e-11ce-11ed-b5dc-213f5c972cc4?shareToken=0d704635d470ac18ebfc291e5698be39">Diabetes patients win access to ‘life-changing’ Dexcom gadget</a> (Great News for Diabetic in the UK - I've been fighting for this for 6 years! )<br><br>
+
+
+
+
+
+
+
+
+
+
+
+-->
