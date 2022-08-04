@@ -1,0 +1,5 @@
+2022-08-04 17:31:08: == Sync Started by User Command
+2022-08-04 17:31:08: Delete File C:/Users/lanca/StudioProjects/Xdrip-AndroidAps-Nightscout-Docs/Xdrip-AndroidAps-Nightscout-Docs-1/docs/Helpful/_gsdata_/_insync_v4.gsl
+- ERROR: The system cannot find the path specified.  (error 3)
+2022-08-04 17:31:08: Start only 1 threads, limited by tasks to run
+2022-08-04 17:31:08: == Sync Complete. Time: 00:00:00, Speed: 0.00/s, OK: 0, Errors: 1
